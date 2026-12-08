@@ -300,30 +300,63 @@
     return frag;
   }
 
+  function efficiencyTable(rows) {
+    return table(
+      ["Manager", "Efficiency", "Points Benched", "Weeks"],
+      rows.map(function (r) {
+        return [r.manager, (r.efficiency * 100).toFixed(1) + "%",
+                Math.round(r.leftOnBench).toLocaleString(), r.weeks];
+      })
+    );
+  }
+
+  function worstWeeksTable(rows) {
+    return table(
+      ["Manager", "Season", "Started", "Could Have", "Left"],
+      rows.map(function (r) {
+        return [r.manager, r.year + " wk" + r.week, r.actual.toFixed(1),
+                r.optimal.toFixed(1), r.leftOnBench.toFixed(1)];
+      })
+    );
+  }
+
   function lineups() {
+    var season = liveSeason();
     var frag = document.createDocumentFragment();
+
+    // The method up front, because it defines the numbers in every table
+    // below it and repeating it per section would be noise.
     frag.appendChild(explain(
       "What you started, over the best legal lineup that roster could have " +
       "produced. 100% means you could not have done better with hindsight. Slot " +
       "rules are read from each season, which matters — this league went from " +
       "nine starters and one quarterback to eleven with two."
     ));
-    frag.appendChild(table(
-      ["Manager", "Efficiency", "Points Benched", "Weeks"],
-      data.lineups.career.map(function (r) {
-        return [r.manager, (r.efficiency * 100).toFixed(1) + "%",
-                Math.round(r.leftOnBench).toLocaleString(), r.weeks];
-      })
-    ));
+
+    // This season first, then the all-time tables underneath. Whether a season
+    // is in progress decides whether these appear at all, so the tab reads the
+    // same in the offseason as it did before any of this existed.
+    if (season) {
+      var mine = data.lineups.seasons.filter(function (r) {
+        return r.year === season.year;
+      }).sort(function (a, b) { return b.efficiency - a.efficiency; });
+
+      frag.appendChild(el("h3", null, "This Season, Through Week " + season.throughWeek));
+      frag.appendChild(efficiencyTable(mine));
+
+      var worstNow = data.lineups.currentWorstWeeks || [];
+      if (worstNow.length) {
+        frag.appendChild(el("h3", null, "Worst Weeks This Season"));
+        frag.appendChild(worstWeeksTable(worstNow));
+      }
+
+      frag.appendChild(el("h3", null, "All-Time"));
+    }
+
+    frag.appendChild(efficiencyTable(data.lineups.career));
 
     frag.appendChild(el("h3", null, "Worst Weeks Ever"));
-    frag.appendChild(table(
-      ["Manager", "Season", "Started", "Could Have", "Left"],
-      data.lineups.worstWeeks.map(function (r) {
-        return [r.manager, r.year + " wk" + r.week, r.actual.toFixed(1),
-                r.optimal.toFixed(1), r.leftOnBench.toFixed(1)];
-      })
-    ));
+    frag.appendChild(worstWeeksTable(data.lineups.worstWeeks));
     return frag;
   }
 

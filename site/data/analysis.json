@@ -1168,7 +1168,7 @@
     ]
   },
   "firstSeason": 2018,
-  "generated": "2026-12-02",
+  "generated": "2026-12-07",
   "headToHead": [
     {
       "avgMargin": 8.06,
@@ -2344,545 +2344,677 @@
         "weeks": 15
       }
     ],
+    "currentWorstWeeks": [
+      {
+        "actual": 122.34,
+        "leftOnBench": 55.92,
+        "manager": "Tommy G.",
+        "optimal": 178.26,
+        "week": 1,
+        "year": 2026
+      },
+      {
+        "actual": 158.58,
+        "leftOnBench": 54.54,
+        "manager": "Max O.",
+        "optimal": 213.12,
+        "week": 3,
+        "year": 2026
+      },
+      {
+        "actual": 150.16,
+        "leftOnBench": 52.0,
+        "manager": "Liam H.",
+        "optimal": 202.16,
+        "week": 5,
+        "year": 2026
+      },
+      {
+        "actual": 119.24,
+        "leftOnBench": 51.04,
+        "manager": "Griffin B.",
+        "optimal": 170.28,
+        "week": 4,
+        "year": 2026
+      },
+      {
+        "actual": 121.96,
+        "leftOnBench": 47.88,
+        "manager": "Griffin B.",
+        "optimal": 169.84,
+        "week": 3,
+        "year": 2026
+      }
+    ],
     "seasons": [
       {
         "efficiency": 0.887,
         "leftOnBench": 227.9,
         "manager": "Griffin B.",
+        "weeks": 14,
         "year": 2018
       },
       {
         "efficiency": 0.8747,
         "leftOnBench": 291.9,
         "manager": "Jack C.",
+        "weeks": 16,
         "year": 2018
       },
       {
         "efficiency": 0.8308,
         "leftOnBench": 386.2,
         "manager": "Josh D.",
+        "weeks": 15,
         "year": 2018
       },
       {
         "efficiency": 0.9003,
         "leftOnBench": 179.8,
         "manager": "Liam H.",
+        "weeks": 13,
         "year": 2018
       },
       {
         "efficiency": 0.9062,
         "leftOnBench": 213.2,
         "manager": "Max O.",
+        "weeks": 15,
         "year": 2018
       },
       {
         "efficiency": 0.8652,
         "leftOnBench": 220.8,
         "manager": "Nathan M.",
+        "weeks": 13,
         "year": 2018
       },
       {
         "efficiency": 0.7835,
         "leftOnBench": 347.7,
         "manager": "Spencer C.",
+        "weeks": 13,
         "year": 2018
       },
       {
         "efficiency": 0.7932,
         "leftOnBench": 333.8,
         "manager": "Teddy C.",
+        "weeks": 13,
         "year": 2018
       },
       {
         "efficiency": 0.8865,
         "leftOnBench": 213.1,
         "manager": "Tommy G.",
+        "weeks": 14,
         "year": 2018
       },
       {
         "efficiency": 0.917,
         "leftOnBench": 194.1,
         "manager": "Tyler S.",
+        "weeks": 16,
         "year": 2018
       },
       {
         "efficiency": 0.8571,
         "leftOnBench": 265.3,
         "manager": "Griffin B.",
+        "weeks": 14,
         "year": 2019
       },
       {
         "efficiency": 0.8772,
         "leftOnBench": 229.4,
         "manager": "Jack C.",
+        "weeks": 14,
         "year": 2019
       },
       {
         "efficiency": 0.8735,
         "leftOnBench": 302.8,
         "manager": "Liam H.",
+        "weeks": 16,
         "year": 2019
       },
       {
         "efficiency": 0.896,
         "leftOnBench": 223.5,
         "manager": "Max O.",
+        "weeks": 15,
         "year": 2019
       },
       {
         "efficiency": 0.7761,
         "leftOnBench": 328.3,
         "manager": "Nathan M.",
+        "weeks": 13,
         "year": 2019
       },
       {
         "efficiency": 0.8814,
         "leftOnBench": 289.2,
         "manager": "Olivia M.",
+        "weeks": 15,
         "year": 2019
       },
       {
         "efficiency": 0.7188,
         "leftOnBench": 493.3,
         "manager": "Spencer C.",
+        "weeks": 13,
         "year": 2019
       },
       {
         "efficiency": 0.8261,
         "leftOnBench": 255.3,
         "manager": "Teddy C.",
+        "weeks": 13,
         "year": 2019
       },
       {
         "efficiency": 0.8712,
         "leftOnBench": 324.9,
         "manager": "Tommy G.",
+        "weeks": 16,
         "year": 2019
       },
       {
         "efficiency": 0.8519,
         "leftOnBench": 261.7,
         "manager": "Tyler S.",
+        "weeks": 13,
         "year": 2019
       },
       {
         "efficiency": 0.8606,
         "leftOnBench": 242.9,
         "manager": "Griffin B.",
+        "weeks": 13,
         "year": 2020
       },
       {
         "efficiency": 0.8565,
         "leftOnBench": 240.0,
         "manager": "Jack C.",
+        "weeks": 13,
         "year": 2020
       },
       {
         "efficiency": 0.8686,
         "leftOnBench": 324.9,
         "manager": "Liam H.",
+        "weeks": 16,
         "year": 2020
       },
       {
         "efficiency": 0.8949,
         "leftOnBench": 230.1,
         "manager": "Max O.",
+        "weeks": 15,
         "year": 2020
       },
       {
         "efficiency": 0.8888,
         "leftOnBench": 238.5,
         "manager": "Nathan M.",
+        "weeks": 15,
         "year": 2020
       },
       {
         "efficiency": 0.8884,
         "leftOnBench": 213.0,
         "manager": "Olivia M.",
+        "weeks": 14,
         "year": 2020
       },
       {
         "efficiency": 0.8947,
         "leftOnBench": 187.6,
         "manager": "Spencer C.",
+        "weeks": 13,
         "year": 2020
       },
       {
         "efficiency": 0.8643,
         "leftOnBench": 308.8,
         "manager": "Teddy C.",
+        "weeks": 16,
         "year": 2020
       },
       {
         "efficiency": 0.8663,
         "leftOnBench": 224.3,
         "manager": "Tommy G.",
+        "weeks": 13,
         "year": 2020
       },
       {
         "efficiency": 0.8762,
         "leftOnBench": 232.8,
         "manager": "Tyler S.",
+        "weeks": 14,
         "year": 2020
       },
       {
         "efficiency": 0.8575,
         "leftOnBench": 356.9,
         "manager": "Griffin B.",
+        "weeks": 17,
         "year": 2021
       },
       {
         "efficiency": 0.8779,
         "leftOnBench": 264.4,
         "manager": "Jack C.",
+        "weeks": 14,
         "year": 2021
       },
       {
         "efficiency": 0.8518,
         "leftOnBench": 291.4,
         "manager": "Liam H.",
+        "weeks": 14,
         "year": 2021
       },
       {
         "efficiency": 0.8663,
         "leftOnBench": 312.5,
         "manager": "Max O.",
+        "weeks": 17,
         "year": 2021
       },
       {
         "efficiency": 0.8472,
         "leftOnBench": 291.6,
         "manager": "Nathan M.",
+        "weeks": 14,
         "year": 2021
       },
       {
         "efficiency": 0.8866,
         "leftOnBench": 277.2,
         "manager": "Olivia M.",
+        "weeks": 16,
         "year": 2021
       },
       {
         "efficiency": 0.9102,
         "leftOnBench": 186.8,
         "manager": "Spencer C.",
+        "weeks": 15,
         "year": 2021
       },
       {
         "efficiency": 0.8589,
         "leftOnBench": 258.0,
         "manager": "Teddy C.",
+        "weeks": 14,
         "year": 2021
       },
       {
         "efficiency": 0.8492,
         "leftOnBench": 315.8,
         "manager": "Tommy G.",
+        "weeks": 15,
         "year": 2021
       },
       {
         "efficiency": 0.8673,
         "leftOnBench": 311.5,
         "manager": "Tyler S.",
+        "weeks": 16,
         "year": 2021
       },
       {
         "efficiency": 0.8452,
         "leftOnBench": 394.1,
         "manager": "Griffin B.",
+        "weeks": 16,
         "year": 2022
       },
       {
         "efficiency": 0.8695,
         "leftOnBench": 250.7,
         "manager": "Jack C.",
+        "weeks": 14,
         "year": 2022
       },
       {
         "efficiency": 0.8768,
         "leftOnBench": 241.9,
         "manager": "Liam H.",
+        "weeks": 14,
         "year": 2022
       },
       {
         "efficiency": 0.8629,
         "leftOnBench": 357.6,
         "manager": "Max O.",
+        "weeks": 17,
         "year": 2022
       },
       {
         "efficiency": 0.89,
         "leftOnBench": 299.8,
         "manager": "Nathan M.",
+        "weeks": 17,
         "year": 2022
       },
       {
         "efficiency": 0.9136,
         "leftOnBench": 182.4,
         "manager": "Olivia M.",
+        "weeks": 14,
         "year": 2022
       },
       {
         "efficiency": 0.8884,
         "leftOnBench": 282.6,
         "manager": "Spencer C.",
+        "weeks": 15,
         "year": 2022
       },
       {
         "efficiency": 0.8576,
         "leftOnBench": 323.6,
         "manager": "Teddy C.",
+        "weeks": 15,
         "year": 2022
       },
       {
         "efficiency": 0.9036,
         "leftOnBench": 241.8,
         "manager": "Tommy G.",
+        "weeks": 16,
         "year": 2022
       },
       {
         "efficiency": 0.8723,
         "leftOnBench": 258.6,
         "manager": "Tyler S.",
+        "weeks": 14,
         "year": 2022
       },
       {
         "efficiency": 0.8756,
         "leftOnBench": 347.7,
         "manager": "Griffin B.",
+        "weeks": 16,
         "year": 2023
       },
       {
         "efficiency": 0.8431,
         "leftOnBench": 449.9,
         "manager": "Jack C.",
+        "weeks": 17,
         "year": 2023
       },
       {
         "efficiency": 0.851,
         "leftOnBench": 403.2,
         "manager": "Liam H.",
+        "weeks": 17,
         "year": 2023
       },
       {
         "efficiency": 0.8911,
         "leftOnBench": 277.6,
         "manager": "Max O.",
+        "weeks": 16,
         "year": 2023
       },
       {
         "efficiency": 0.8713,
         "leftOnBench": 273.3,
         "manager": "Nathan M.",
+        "weeks": 15,
         "year": 2023
       },
       {
         "efficiency": 0.8417,
         "leftOnBench": 348.8,
         "manager": "Olivia M.",
+        "weeks": 14,
         "year": 2023
       },
       {
         "efficiency": 0.9142,
         "leftOnBench": 172.6,
         "manager": "Spencer C.",
+        "weeks": 14,
         "year": 2023
       },
       {
         "efficiency": 0.885,
         "leftOnBench": 236.9,
         "manager": "Teddy C.",
+        "weeks": 14,
         "year": 2023
       },
       {
         "efficiency": 0.8719,
         "leftOnBench": 271.2,
         "manager": "Tommy G.",
+        "weeks": 15,
         "year": 2023
       },
       {
         "efficiency": 0.8492,
         "leftOnBench": 305.7,
         "manager": "Tyler S.",
+        "weeks": 14,
         "year": 2023
       },
       {
         "efficiency": 0.8946,
         "leftOnBench": 245.2,
         "manager": "Griffin B.",
+        "weeks": 15,
         "year": 2024
       },
       {
         "efficiency": 0.8705,
         "leftOnBench": 251.9,
         "manager": "Jack C.",
+        "weeks": 14,
         "year": 2024
       },
       {
         "efficiency": 0.9015,
         "leftOnBench": 214.0,
         "manager": "Liam H.",
+        "weeks": 14,
         "year": 2024
       },
       {
         "efficiency": 0.8827,
         "leftOnBench": 307.2,
         "manager": "Max O.",
+        "weeks": 17,
         "year": 2024
       },
       {
         "efficiency": 0.8676,
         "leftOnBench": 269.0,
         "manager": "Nathan M.",
+        "weeks": 14,
         "year": 2024
       },
       {
         "efficiency": 0.9015,
         "leftOnBench": 265.1,
         "manager": "Olivia M.",
+        "weeks": 16,
         "year": 2024
       },
       {
         "efficiency": 0.872,
         "leftOnBench": 310.2,
         "manager": "Spencer C.",
+        "weeks": 15,
         "year": 2024
       },
       {
         "efficiency": 0.8923,
         "leftOnBench": 311.1,
         "manager": "Teddy C.",
+        "weeks": 17,
         "year": 2024
       },
       {
         "efficiency": 0.8764,
         "leftOnBench": 353.2,
         "manager": "Tommy G.",
+        "weeks": 16,
         "year": 2024
       },
       {
         "efficiency": 0.8476,
         "leftOnBench": 302.6,
         "manager": "Tyler S.",
+        "weeks": 14,
         "year": 2024
       },
       {
         "efficiency": 0.8942,
         "leftOnBench": 224.7,
         "manager": "Griffin B.",
+        "weeks": 14,
         "year": 2025
       },
       {
         "efficiency": 0.8436,
         "leftOnBench": 337.2,
         "manager": "Jack C.",
+        "weeks": 14,
         "year": 2025
       },
       {
         "efficiency": 0.8625,
         "leftOnBench": 375.9,
         "manager": "Liam H.",
+        "weeks": 17,
         "year": 2025
       },
       {
         "efficiency": 0.8852,
         "leftOnBench": 321.3,
         "manager": "Max O.",
+        "weeks": 16,
         "year": 2025
       },
       {
         "efficiency": 0.8922,
         "leftOnBench": 218.5,
         "manager": "Nathan M.",
+        "weeks": 14,
         "year": 2025
       },
       {
         "efficiency": 0.8909,
         "leftOnBench": 246.8,
         "manager": "Olivia M.",
+        "weeks": 15,
         "year": 2025
       },
       {
         "efficiency": 0.9193,
         "leftOnBench": 233.7,
         "manager": "Spencer C.",
+        "weeks": 16,
         "year": 2025
       },
       {
         "efficiency": 0.8446,
         "leftOnBench": 430.9,
         "manager": "Teddy C.",
+        "weeks": 17,
         "year": 2025
       },
       {
         "efficiency": 0.8948,
         "leftOnBench": 247.5,
         "manager": "Tommy G.",
+        "weeks": 15,
         "year": 2025
       },
       {
         "efficiency": 0.8833,
         "leftOnBench": 266.9,
         "manager": "Tyler S.",
+        "weeks": 14,
         "year": 2025
       },
       {
         "efficiency": 0.8902,
         "leftOnBench": 229.8,
         "manager": "Griffin B.",
+        "weeks": 12,
         "year": 2026
       },
       {
         "efficiency": 0.899,
         "leftOnBench": 168.9,
         "manager": "Jack C.",
+        "weeks": 12,
         "year": 2026
       },
       {
         "efficiency": 0.8856,
         "leftOnBench": 209.4,
         "manager": "Liam H.",
+        "weeks": 12,
         "year": 2026
       },
       {
         "efficiency": 0.856,
         "leftOnBench": 292.2,
         "manager": "Max O.",
+        "weeks": 12,
         "year": 2026
       },
       {
         "efficiency": 0.8688,
         "leftOnBench": 236.7,
         "manager": "Nathan M.",
+        "weeks": 12,
         "year": 2026
       },
       {
         "efficiency": 0.9041,
         "leftOnBench": 166.9,
         "manager": "Olivia M.",
+        "weeks": 12,
         "year": 2026
       },
       {
         "efficiency": 0.8509,
         "leftOnBench": 254.3,
         "manager": "Spencer C.",
+        "weeks": 12,
         "year": 2026
       },
       {
         "efficiency": 0.9324,
         "leftOnBench": 129.2,
         "manager": "Teddy C.",
+        "weeks": 12,
         "year": 2026
       },
       {
         "efficiency": 0.8481,
         "leftOnBench": 299.3,
         "manager": "Tommy G.",
+        "weeks": 12,
         "year": 2026
       },
       {
         "efficiency": 0.8903,
         "leftOnBench": 210.5,
         "manager": "Tyler S.",
+        "weeks": 12,
         "year": 2026
       }
     ],

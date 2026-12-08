@@ -240,7 +240,7 @@ def efficiency(history, rows=None):
     rows = rows if rows is not None else load_lineups(history)
 
     career = collections.defaultdict(lambda: [0.0, 0.0, 0])
-    seasons = collections.defaultdict(lambda: [0.0, 0.0])
+    seasons = collections.defaultdict(lambda: [0.0, 0.0, 0])
     for row in rows:
         c = career[row["manager"]]
         c[0] += row["actual"]
@@ -249,6 +249,7 @@ def efficiency(history, rows=None):
         s = seasons[(row["year"], row["manager"])]
         s[0] += row["actual"]
         s[1] += row["optimal"]
+        s[2] += 1
 
     def name(manager):
         return history.managers.get(manager, manager)
@@ -269,33 +270,52 @@ def efficiency(history, rows=None):
         reverse=True,
     )
 
-    worst = sorted(rows, key=lambda row: row["left_on_bench"], reverse=True)[:10]
-    worst_rows = [
-        {
-            "manager": name(row["manager"]),
-            "year": row["year"],
-            "week": row["week"],
-            "actual": row["actual"],
-            "optimal": row["optimal"],
-            "leftOnBench": row["left_on_bench"],
-        }
-        for row in worst
-    ]
+    def worst_of(subset, count):
+        return [
+            {
+                "manager": name(row["manager"]),
+                "year": row["year"],
+                "week": row["week"],
+                "actual": row["actual"],
+                "optimal": row["optimal"],
+                "leftOnBench": row["left_on_bench"],
+            }
+            for row in sorted(
+                subset, key=lambda row: row["left_on_bench"], reverse=True
+            )[:count]
+        ]
+
+    worst_rows = worst_of(rows, 10)
+
+    # The same list for the season being played, scoped here rather than
+    # filtered in the page: worstWeeks is only the all-time top ten, and a
+    # season a few months old normally has nothing in it, so a page filtering
+    # that list would show an empty table and imply nobody had a bad week.
+    live = [year for year, season in history.seasons.items() if not season.complete]
+    current_worst = worst_of(
+        [row for row in rows if row["year"] == max(live)], 5
+    ) if live else []
 
     season_rows = sorted(
         (
             {
                 "year": year,
                 "manager": name(manager),
+                "weeks": weeks,
                 "efficiency": round(actual / optimal, 4) if optimal else None,
                 "leftOnBench": round(optimal - actual, 1),
             }
-            for (year, manager), (actual, optimal) in seasons.items()
+            for (year, manager), (actual, optimal, weeks) in seasons.items()
         ),
         key=lambda row: (row["year"], row["manager"]),
     )
 
-    return {"career": career_rows, "seasons": season_rows, "worstWeeks": worst_rows}
+    return {
+        "career": career_rows,
+        "seasons": season_rows,
+        "worstWeeks": worst_rows,
+        "currentWorstWeeks": current_worst,
+    }
 
 
 def validate_lineups(history, rows=None):
