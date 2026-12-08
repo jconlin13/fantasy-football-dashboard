@@ -104,7 +104,7 @@
     });
 
     frag.appendChild(table(
-      ["Seed", "Manager", "W", "L", "Points", "Expected", "Luck"],
+      ["Seed", "Manager", "W", "L", "Points", "Expected Wins", "Luck (Wins)"],
       season.standings.map(function (row, index) {
         var mine = lucky[row.manager];
         return [
@@ -271,7 +271,19 @@
   }
 
   function luck() {
+    var season = liveSeason();
     var frag = document.createDocumentFragment();
+    // Says outright that these career numbers already include the season being
+    // played, and how far into it they run. Without it the table gives a reader
+    // no way to tell whether this week's games are in it or whether they are
+    // looking at something that stopped updating in January.
+    if (season) {
+      frag.appendChild(explain(
+        "Career totals, up to date through week " + season.throughWeek + " of " +
+        season.year + ". This season is in these numbers; for it on its own, see " +
+        "the This Season tab."
+      ));
+    }
     frag.appendChild(explain(
       "Each week, your score is compared with every other team that played: beat " +
       "7 of 9 and you earned 0.78 of a win. Add those up and you get expected " +
