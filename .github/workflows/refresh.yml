@@ -11,6 +11,7 @@ permissions:
   contents: write   # to commit refreshed data
   pages: write
   id-token: write
+  actions: read     # to see whether the uploaded artifact is listed yet
 
 concurrency:
   group: refresh
@@ -64,4 +65,27 @@ jobs:
       - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
         with:
           path: site
+
+      # Same read-after-write race deploy.yml guards against -- see the long
+      # comment there. It matters more here: this job runs unattended every
+      # Tuesday, and losing the race means a red run and a week-old site even
+      # though the data was fetched, validated and committed correctly.
+      - name: Wait for the artifact to be listed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          for attempt in $(seq 1 30); do
+            found=$(gh api \
+              "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts" \
+              --jq '[.artifacts[] | select(.name == "github-pages")] | length')
+            if [ "$found" -gt 0 ]; then
+              echo "artifact listed after $attempt attempt(s)"
+              exit 0
+            fi
+            sleep 2
+          done
+          echo "artifact never appeared in the API after 60s" >&2
+          exit 1
+
       - uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4

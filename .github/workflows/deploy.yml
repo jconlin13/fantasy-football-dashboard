@@ -18,6 +18,7 @@ permissions:
   pages: write
   id-token: write
   contents: read
+  actions: read    # to see whether the uploaded artifact is listed yet
 
 concurrency:
   group: pages
@@ -35,5 +36,32 @@ jobs:
       - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
         with:
           path: site
+
+      # GitHub's artifact API is eventually consistent on read-after-write. The
+      # upload above finalizes and hands back an artifact id, but deploy-pages
+      # asks for that artifact a few hundred milliseconds later and sometimes
+      # gets nothing, failing the run with "No artifacts named github-pages
+      # were found" -- a message that reads like the upload never happened.
+      # Seen twice on 2026-12-08: upload finalized, the query 337ms later found
+      # zero, and an identical re-run passed. Waiting until the artifact is
+      # actually listed costs about a second normally and removes the race.
+      - name: Wait for the artifact to be listed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          for attempt in $(seq 1 30); do
+            found=$(gh api \
+              "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts" \
+              --jq '[.artifacts[] | select(.name == "github-pages")] | length')
+            if [ "$found" -gt 0 ]; then
+              echo "artifact listed after $attempt attempt(s)"
+              exit 0
+            fi
+            sleep 2
+          done
+          echo "artifact never appeared in the API after 60s" >&2
+          exit 1
+
       - id: deployment
         uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
