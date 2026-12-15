@@ -71,8 +71,9 @@ class Season(object):
         status = settings.get("status") or {}
         self.regular_weeks = schedule.get("matchupPeriodCount") or 0
         self.playoff_teams = schedule.get("playoffTeamCount") or 0
+        self.last_scoring_period = status.get("finalScoringPeriod") or 0
         self.final_week = min(
-            status.get("finalScoringPeriod") or 0,
+            self.last_scoring_period,
             status.get("latestScoringPeriod") or 0,
         )
         self.roster_slots = (
@@ -117,7 +118,31 @@ class Season(object):
 
     @property
     def complete(self):
-        return self.final_week >= self.regular_weeks > 0
+        """Whether the season is over, meaning the title has been decided.
+
+        This used to read `final_week >= regular_weeks`, which flips the moment
+        the last *regular season* week shows up, with the whole postseason
+        still to play. On 2026-12-08 that marked 2026 complete when it had no
+        playoff games and no champion: the live standings vanished from the
+        site, this season's blocks dropped off the Lineups and Luck tabs, and
+        the Champions tab gained a 2026 row with an empty trophy.
+
+        The champion is filled in by the bracket walk in classify_postseason,
+        so this stays false until a title game has actually been played and
+        won -- which is the thing every caller actually means by "finished".
+        """
+        return self.champion is not None
+
+    @property
+    def scheduled_end_passed(self):
+        """Whether ESPN's own last scoring period for this season has gone by.
+
+        Only used to catch the contradiction: a season the calendar says is
+        over but whose bracket produced no champion means the walk failed, and
+        `complete` would quietly stay false forever, skipping validation and
+        leaving the season out of the record books. validate_model shouts.
+        """
+        return self.final_week >= self.last_scoring_period > 0
 
 
 def classify_postseason(season, weeks):

@@ -96,7 +96,20 @@ def main():
             # ESPN record this compares to is rankCalculatedFinal, which ESPN
             # leaves at 0 until the bracket resolves. The site still shows this
             # season's standings and week records -- see season_summaries.
-            print("=== %d === in progress, nothing final to check\n" % year)
+            #
+            # Unless ESPN's own last scoring period has already gone by, in
+            # which case the season is over and the bracket walk failed to name
+            # a champion. Left alone that is silent: this check would skip the
+            # season forever and it would never reach the record books.
+            if season.scheduled_end_passed:
+                print(
+                    "=== %d === FAIL: ESPN's last scoring period (%d) has passed "
+                    "but the bracket produced no champion\n"
+                    % (year, season.last_scoring_period)
+                )
+                mismatches += 1
+            else:
+                print("=== %d === in progress, nothing final to check\n" % year)
             continue
 
         regular_only = records_for(history, year, (REGULAR,))

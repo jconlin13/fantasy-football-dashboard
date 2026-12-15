@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08",
+  "generated": "2026-12-15",
   "leagueName": "MHD Fantasy League",
   "rosters": {
     "2018": {
@@ -12351,7 +12351,7 @@
         {
           "name": "Kirk Cousins",
           "playerId": 14880,
-          "points": 226.0,
+          "points": 230.5,
           "position": "QB",
           "round": null,
           "roundPick": null,
@@ -12360,7 +12360,7 @@
         {
           "name": "Caleb Williams",
           "playerId": 4431611,
-          "points": 171.1,
+          "points": 188.0,
           "position": "QB",
           "round": 4,
           "roundPick": 8,
@@ -12369,7 +12369,7 @@
         {
           "name": "Jayden Daniels",
           "playerId": 4426348,
-          "points": 160.5,
+          "points": 175.2,
           "position": "QB",
           "round": 2,
           "roundPick": 8,
@@ -12378,7 +12378,7 @@
         {
           "name": "Kenneth Walker III",
           "playerId": 4567048,
-          "points": 215.4,
+          "points": 225.9,
           "position": "RB",
           "round": 6,
           "roundPick": 8,
@@ -12387,7 +12387,7 @@
         {
           "name": "Bhayshul Tuten",
           "playerId": 4882093,
-          "points": 155.8,
+          "points": 169.7,
           "position": "RB",
           "round": 8,
           "roundPick": 8,
@@ -12396,7 +12396,7 @@
         {
           "name": "Jonah Coleman",
           "playerId": 4702555,
-          "points": 129.3,
+          "points": 140.2,
           "position": "RB",
           "round": null,
           "roundPick": null,
@@ -12414,7 +12414,7 @@
         {
           "name": "Jacory Croskey-Merritt",
           "playerId": 4575131,
-          "points": 88.2,
+          "points": 102.6,
           "position": "RB",
           "round": 15,
           "roundPick": 3,
@@ -12423,7 +12423,7 @@
         {
           "name": "Ja'Marr Chase",
           "playerId": 4362628,
-          "points": 233.6,
+          "points": 248.6,
           "position": "WR",
           "round": 1,
           "roundPick": 3,
@@ -12450,7 +12450,7 @@
         {
           "name": "DK Metcalf",
           "playerId": 4047650,
-          "points": 117.0,
+          "points": 129.1,
           "position": "WR",
           "round": 12,
           "roundPick": 8,
@@ -12459,7 +12459,7 @@
         {
           "name": "Makai Lemon",
           "playerId": 4870795,
-          "points": 96.2,
+          "points": 104.9,
           "position": "WR",
           "round": null,
           "roundPick": null,
@@ -12468,7 +12468,7 @@
         {
           "name": "Brock Bowers",
           "playerId": 4432665,
-          "points": 149.8,
+          "points": 158.3,
           "position": "TE",
           "round": 3,
           "roundPick": 3,
@@ -12477,7 +12477,7 @@
         {
           "name": "Dalton Schultz",
           "playerId": 3117256,
-          "points": 94.7,
+          "points": 100.8,
           "position": "TE",
           "round": null,
           "roundPick": null,
@@ -12486,8 +12486,17 @@
         {
           "name": "Will Reichard",
           "playerId": 4567104,
-          "points": 121.0,
+          "points": 127.0,
           "position": "K",
+          "round": null,
+          "roundPick": null,
+          "status": "Free Agent"
+        },
+        {
+          "name": "49ers D/ST",
+          "playerId": -16025,
+          "points": 132.0,
+          "position": "D/ST",
           "round": null,
           "roundPick": null,
           "status": "Free Agent"
@@ -12495,27 +12504,18 @@
         {
           "name": "Steelers D/ST",
           "playerId": -16023,
-          "points": 124.0,
+          "points": 129.0,
           "position": "D/ST",
           "round": 14,
           "roundPick": 8,
           "status": "Drafted"
-        },
-        {
-          "name": "49ers D/ST",
-          "playerId": -16025,
-          "points": 121.0,
-          "position": "D/ST",
-          "round": null,
-          "roundPick": null,
-          "status": "Free Agent"
         }
       ],
       "Jack C.": [
         {
           "name": "Jordan Love",
           "playerId": 4036378,
-          "points": 228.2,
+          "points": 257.5,
           "position": "QB",
           "round": 6,
           "roundPick": 9,
@@ -12524,7 +12524,7 @@
         {
           "name": "Jacoby Brissett",
           "playerId": 2578570,
-          "points": 151.1,
+          "points": 172.7,
           "position": "QB",
           "round": 12,
           "roundPick": 9,
@@ -12533,7 +12533,7 @@
         {
           "name": "J.J. McCarthy",
           "playerId": 4433970,
-          "points": 92.0,
+          "points": 104.1,
           "position": "QB",
           "round": null,
           "roundPick": null,
@@ -12551,7 +12551,7 @@
         {
           "name": "Blake Corum",
           "playerId": 4429096,
-          "points": 157.0,
+          "points": 169.1,
           "position": "RB",
           "round": null,
           "roundPick": null,
@@ -12560,25 +12560,16 @@
         {
           "name": "Saquon Barkley",
           "playerId": 3929630,
-          "points": 96.7,
+          "points": 102.8,
           "position": "RB",
           "round": 2,
           "roundPick": 9,
           "status": "Drafted"
         },
         {
-          "name": "Jonathon Brooks",
-          "playerId": 4678008,
-          "points": 12.1,
-          "position": "RB",
-          "round": 8,
-          "roundPick": 9,
-          "status": "Drafted"
-        },
-        {
           "name": "Christian Watson",
           "playerId": 4248528,
-          "points": 220.4,
+          "points": 237.2,
           "position": "WR",
           "round": 9,
           "roundPick": 2,
@@ -12587,34 +12578,34 @@
         {
           "name": "Jameson Williams",
           "playerId": 4426388,
-          "points": 151.4,
+          "points": 182.9,
           "position": "WR",
           "round": 7,
           "roundPick": 2,
           "status": "Drafted"
         },
         {
-          "name": "Khalil Shakir",
-          "playerId": 4373678,
-          "points": 125.3,
-          "position": "WR",
-          "round": null,
-          "roundPick": null,
-          "status": "Free Agent"
-        },
-        {
           "name": "Jakobi Meyers",
           "playerId": 3916433,
-          "points": 123.8,
+          "points": 147.6,
           "position": "WR",
           "round": 11,
           "roundPick": 2,
           "status": "Drafted"
         },
         {
+          "name": "Khalil Shakir",
+          "playerId": 4373678,
+          "points": 146.6,
+          "position": "WR",
+          "round": null,
+          "roundPick": null,
+          "status": "Free Agent"
+        },
+        {
           "name": "Jaylen Waddle",
           "playerId": 4372016,
-          "points": 112.0,
+          "points": 121.7,
           "position": "WR",
           "round": null,
           "roundPick": null,
@@ -12623,7 +12614,7 @@
         {
           "name": "Germie Bernard",
           "playerId": 4685261,
-          "points": 85.9,
+          "points": 91.5,
           "position": "WR",
           "round": null,
           "roundPick": null,
@@ -12632,7 +12623,7 @@
         {
           "name": "Mack Hollins",
           "playerId": 2991662,
-          "points": 79.7,
+          "points": 83.1,
           "position": "WR",
           "round": null,
           "roundPick": null,
@@ -12648,9 +12639,18 @@
           "status": "Added"
         },
         {
+          "name": "AJ Barner",
+          "playerId": 4576297,
+          "points": 91.9,
+          "position": "TE",
+          "round": null,
+          "roundPick": null,
+          "status": "Free Agent"
+        },
+        {
           "name": "Jake Bates",
           "playerId": 4689936,
-          "points": 109.0,
+          "points": 118.0,
           "position": "K",
           "round": 14,
           "roundPick": 9,
@@ -12659,7 +12659,7 @@
         {
           "name": "Seahawks D/ST",
           "playerId": -16026,
-          "points": 113.0,
+          "points": 133.0,
           "position": "D/ST",
           "round": 10,
           "roundPick": 9,
@@ -12668,7 +12668,7 @@
         {
           "name": "Lions D/ST",
           "playerId": -16008,
-          "points": 86.0,
+          "points": 90.0,
           "position": "D/ST",
           "round": null,
           "roundPick": null,
@@ -12679,7 +12679,7 @@
         {
           "name": "Joe Burrow",
           "playerId": 3915511,
-          "points": 281.6,
+          "points": 296.3,
           "position": "QB",
           "round": 2,
           "roundPick": 2,
@@ -12695,9 +12695,9 @@
           "status": "Free Agent"
         },
         {
-          "name": "Michael Penix Jr.",
-          "playerId": 4360423,
-          "points": 115.3,
+          "name": "Baker Mayfield",
+          "playerId": 3052587,
+          "points": 132.5,
           "position": "QB",
           "round": null,
           "roundPick": null,
@@ -12715,7 +12715,7 @@
         {
           "name": "Jaylen Warren",
           "playerId": 4569987,
-          "points": 172.1,
+          "points": 181.5,
           "position": "RB",
           "round": 9,
           "roundPick": 9,
@@ -12724,7 +12724,7 @@
         {
           "name": "Chase Brown",
           "playerId": 4362238,
-          "points": 152.6,
+          "points": 173.6,
           "position": "RB",
           "round": 4,
           "roundPick": 2,
@@ -12742,7 +12742,7 @@
         {
           "name": "Amon-Ra St. Brown",
           "playerId": 4374302,
-          "points": 231.8,
+          "points": 257.0,
           "position": "WR",
           "round": 1,
           "roundPick": 9,
@@ -12751,7 +12751,7 @@
         {
           "name": "Nico Collins",
           "playerId": 4258173,
-          "points": 151.5,
+          "points": 166.8,
           "position": "WR",
           "round": 3,
           "roundPick": 9,
@@ -12760,34 +12760,34 @@
         {
           "name": "Garrett Wilson",
           "playerId": 4569618,
-          "points": 147.6,
+          "points": 157.2,
           "position": "WR",
           "round": 5,
           "roundPick": 9,
           "status": "Drafted"
         },
         {
-          "name": "Mike Evans",
-          "playerId": 16737,
-          "points": 127.2,
-          "position": "WR",
-          "round": 11,
-          "roundPick": 9,
-          "status": "Drafted"
-        },
-        {
           "name": "Jalen Coker",
           "playerId": 4695883,
-          "points": 125.2,
+          "points": 142.2,
           "position": "WR",
           "round": 15,
           "roundPick": 9,
           "status": "Drafted"
         },
         {
+          "name": "Mike Evans",
+          "playerId": 16737,
+          "points": 130.0,
+          "position": "WR",
+          "round": 11,
+          "roundPick": 9,
+          "status": "Drafted"
+        },
+        {
           "name": "Josh Downs",
           "playerId": 4688813,
-          "points": 119.2,
+          "points": 122.9,
           "position": "WR",
           "round": null,
           "roundPick": null,
@@ -12796,7 +12796,7 @@
         {
           "name": "Tucker Kraft",
           "playerId": 4572680,
-          "points": 100.4,
+          "points": 109.1,
           "position": "TE",
           "round": 10,
           "roundPick": 2,
@@ -12805,7 +12805,7 @@
         {
           "name": "Kyle Pitts Sr.",
           "playerId": 4360248,
-          "points": 90.3,
+          "points": 97.1,
           "position": "TE",
           "round": 7,
           "roundPick": 9,
@@ -12814,7 +12814,7 @@
         {
           "name": "Chig Okonkwo",
           "playerId": 4360635,
-          "points": 71.9,
+          "points": 76.1,
           "position": "TE",
           "round": null,
           "roundPick": null,
@@ -12823,17 +12823,8 @@
         {
           "name": "Ka'imi Fairbairn",
           "playerId": 2971573,
-          "points": 125.0,
+          "points": 140.0,
           "position": "K",
-          "round": null,
-          "roundPick": null,
-          "status": "Free Agent"
-        },
-        {
-          "name": "Bills D/ST",
-          "playerId": -16002,
-          "points": 88.0,
-          "position": "D/ST",
           "round": null,
           "roundPick": null,
           "status": "Free Agent"
@@ -12841,7 +12832,16 @@
         {
           "name": "Commanders D/ST",
           "playerId": -16028,
-          "points": 87.0,
+          "points": 90.0,
+          "position": "D/ST",
+          "round": null,
+          "roundPick": null,
+          "status": "Free Agent"
+        },
+        {
+          "name": "Bills D/ST",
+          "playerId": -16002,
+          "points": 83.0,
           "position": "D/ST",
           "round": null,
           "roundPick": null,
@@ -12852,27 +12852,27 @@
         {
           "name": "Brock Purdy",
           "playerId": 4361741,
-          "points": 254.5,
+          "points": 274.0,
           "position": "QB",
           "round": 5,
           "roundPick": 7,
           "status": "Drafted"
         },
         {
-          "name": "Matthew Stafford",
-          "playerId": 12483,
-          "points": 176.5,
+          "name": "Geno Smith",
+          "playerId": 15864,
+          "points": 182.8,
           "position": "QB",
-          "round": 4,
+          "round": 14,
           "roundPick": 4,
           "status": "Drafted"
         },
         {
-          "name": "Geno Smith",
-          "playerId": 15864,
-          "points": 169.4,
+          "name": "Matthew Stafford",
+          "playerId": 12483,
+          "points": 181.5,
           "position": "QB",
-          "round": 14,
+          "round": 4,
           "roundPick": 4,
           "status": "Drafted"
         },
@@ -12888,7 +12888,7 @@
         {
           "name": "Ashton Jeanty",
           "playerId": 4890973,
-          "points": 191.4,
+          "points": 203.9,
           "position": "RB",
           "round": 3,
           "roundPick": 7,
@@ -12897,7 +12897,7 @@
         {
           "name": "Aaron Jones Sr.",
           "playerId": 3042519,
-          "points": 137.5,
+          "points": 147.2,
           "position": "RB",
           "round": 15,
           "roundPick": 7,
@@ -12906,7 +12906,16 @@
         {
           "name": "Omarion Hampton",
           "playerId": 4685382,
-          "points": 120.8,
+          "points": 133.7,
+          "position": "RB",
+          "round": null,
+          "roundPick": null,
+          "status": "Free Agent"
+        },
+        {
+          "name": "Sione Vaki",
+          "playerId": 4912274,
+          "points": 50.3,
           "position": "RB",
           "round": null,
           "roundPick": null,
@@ -12915,34 +12924,34 @@
         {
           "name": "Carnell Tate",
           "playerId": 4871023,
-          "points": 143.9,
+          "points": 167.1,
           "position": "WR",
           "round": 9,
           "roundPick": 7,
           "status": "Drafted"
         },
         {
-          "name": "Emeka Egbuka",
-          "playerId": 4567750,
-          "points": 112.9,
-          "position": "WR",
-          "round": 6,
-          "roundPick": 4,
-          "status": "Drafted"
-        },
-        {
           "name": "Deebo Samuel Sr.",
           "playerId": 3126486,
-          "points": 110.9,
+          "points": 125.1,
           "position": "WR",
           "round": null,
           "roundPick": null,
           "status": "Free Agent"
         },
         {
+          "name": "Emeka Egbuka",
+          "playerId": 4567750,
+          "points": 121.8,
+          "position": "WR",
+          "round": 6,
+          "roundPick": 4,
+          "status": "Drafted"
+        },
+        {
           "name": "Rashee Rice",
           "playerId": 4428331,
-          "points": 103.8,
+          "points": 109.3,
           "position": "WR",
           "round": 2,
           "roundPick": 4,
@@ -12951,7 +12960,7 @@
         {
           "name": "Isaiah Likely",
           "playerId": 4361050,
-          "points": 183.7,
+          "points": 203.3,
           "position": "TE",
           "round": 12,
           "roundPick": 4,
@@ -12960,7 +12969,7 @@
         {
           "name": "George Kittle",
           "playerId": 3040151,
-          "points": 174.4,
+          "points": 185.4,
           "position": "TE",
           "round": 7,
           "roundPick": 7,
@@ -12969,7 +12978,7 @@
         {
           "name": "Spencer Shrader",
           "playerId": 4571557,
-          "points": 127.0,
+          "points": 134.0,
           "position": "K",
           "round": null,
           "roundPick": null,
@@ -12978,7 +12987,7 @@
         {
           "name": "Chris Boswell",
           "playerId": 17372,
-          "points": 112.0,
+          "points": 123.0,
           "position": "K",
           "round": null,
           "roundPick": null,
@@ -12987,7 +12996,7 @@
         {
           "name": "Broncos D/ST",
           "playerId": -16007,
-          "points": 109.0,
+          "points": 112.0,
           "position": "D/ST",
           "round": 13,
           "roundPick": 7,
@@ -12996,7 +13005,7 @@
         {
           "name": "Packers D/ST",
           "playerId": -16009,
-          "points": 96.0,
+          "points": 98.0,
           "position": "D/ST",
           "round": null,
           "roundPick": null,
@@ -13007,7 +13016,7 @@
         {
           "name": "Josh Allen",
           "playerId": 3918298,
-          "points": 260.4,
+          "points": 295.5,
           "position": "QB",
           "round": 1,
           "roundPick": 1,
@@ -13016,7 +13025,7 @@
         {
           "name": "C.J. Stroud",
           "playerId": 4432577,
-          "points": 241.3,
+          "points": 254.6,
           "position": "QB",
           "round": 11,
           "roundPick": 1,
@@ -13025,7 +13034,7 @@
         {
           "name": "Bo Nix",
           "playerId": 4426338,
-          "points": 166.2,
+          "points": 183.3,
           "position": "QB",
           "round": 2,
           "roundPick": 10,
@@ -13034,7 +13043,7 @@
         {
           "name": "Derrick Henry",
           "playerId": 3043078,
-          "points": 190.0,
+          "points": 198.6,
           "position": "RB",
           "round": 3,
           "roundPick": 1,
@@ -13043,7 +13052,7 @@
         {
           "name": "Kyren Williams",
           "playerId": 4430737,
-          "points": 183.3,
+          "points": 186.8,
           "position": "RB",
           "round": 5,
           "roundPick": 1,
@@ -13061,7 +13070,7 @@
         {
           "name": "Breece Hall",
           "playerId": 4427366,
-          "points": 90.3,
+          "points": 98.9,
           "position": "RB",
           "round": 4,
           "roundPick": 10,
@@ -13079,7 +13088,7 @@
         {
           "name": "Jordan Mason",
           "playerId": 4360569,
-          "points": 62.5,
+          "points": 73.5,
           "position": "RB",
           "round": null,
           "roundPick": null,
@@ -13088,7 +13097,7 @@
         {
           "name": "Stefon Diggs",
           "playerId": 2976212,
-          "points": 138.7,
+          "points": 147.5,
           "position": "WR",
           "round": 12,
           "roundPick": 10,
@@ -13106,7 +13115,7 @@
         {
           "name": "Cooper Kupp",
           "playerId": 2977187,
-          "points": 84.2,
+          "points": 91.4,
           "position": "WR",
           "round": null,
           "roundPick": null,
@@ -13115,7 +13124,7 @@
         {
           "name": "Adonai Mitchell",
           "playerId": 4597500,
-          "points": 77.9,
+          "points": 85.0,
           "position": "WR",
           "round": null,
           "roundPick": null,
@@ -13124,7 +13133,7 @@
         {
           "name": "Travis Kelce",
           "playerId": 15847,
-          "points": 147.2,
+          "points": 170.2,
           "position": "TE",
           "round": 13,
           "roundPick": 1,
@@ -13133,7 +13142,7 @@
         {
           "name": "Dalton Kincaid",
           "playerId": 4385690,
-          "points": 110.1,
+          "points": 117.9,
           "position": "TE",
           "round": null,
           "roundPick": null,
@@ -13142,7 +13151,7 @@
         {
           "name": "Juwan Johnson",
           "playerId": 3929645,
-          "points": 85.0,
+          "points": 98.0,
           "position": "TE",
           "round": null,
           "roundPick": null,
@@ -13151,7 +13160,7 @@
         {
           "name": "Tyler Bass",
           "playerId": 3917232,
-          "points": 133.0,
+          "points": 137.0,
           "position": "K",
           "round": null,
           "roundPick": null,
@@ -13160,7 +13169,7 @@
         {
           "name": "Bears D/ST",
           "playerId": -16003,
-          "points": 117.0,
+          "points": 118.0,
           "position": "D/ST",
           "round": 17,
           "roundPick": 1,
@@ -13171,7 +13180,7 @@
         {
           "name": "Cam Ward",
           "playerId": 4688380,
-          "points": 192.4,
+          "points": 213.9,
           "position": "QB",
           "round": null,
           "roundPick": null,
@@ -13180,7 +13189,7 @@
         {
           "name": "Fernando Mendoza",
           "playerId": 4837248,
-          "points": 51.0,
+          "points": 61.3,
           "position": "QB",
           "round": 14,
           "roundPick": 6,
@@ -13189,7 +13198,7 @@
         {
           "name": "Mason Rudolph",
           "playerId": 3116407,
-          "points": 24.4,
+          "points": 32.2,
           "position": "QB",
           "round": null,
           "roundPick": null,
@@ -13198,7 +13207,7 @@
         {
           "name": "Chuba Hubbard",
           "playerId": 4241416,
-          "points": 264.0,
+          "points": 303.5,
           "position": "RB",
           "round": 10,
           "roundPick": 6,
@@ -13207,7 +13216,7 @@
         {
           "name": "Jonathan Taylor",
           "playerId": 4242335,
-          "points": 205.5,
+          "points": 229.0,
           "position": "RB",
           "round": 3,
           "roundPick": 5,
@@ -13216,7 +13225,7 @@
         {
           "name": "Woody Marks",
           "playerId": 4429059,
-          "points": 95.1,
+          "points": 103.6,
           "position": "RB",
           "round": null,
           "roundPick": null,
@@ -13225,7 +13234,7 @@
         {
           "name": "Zach Charbonnet",
           "playerId": 4426385,
-          "points": 61.4,
+          "points": 78.3,
           "position": "RB",
           "round": 13,
           "roundPick": 5,
@@ -13241,6 +13250,15 @@
           "status": "Drafted"
         },
         {
+          "name": "Malik Nabers",
+          "playerId": 4595348,
+          "points": 185.7,
+          "position": "WR",
+          "round": 4,
+          "roundPick": 6,
+          "status": "Drafted"
+        },
+        {
           "name": "Puka Nacua",
           "playerId": 4426515,
           "points": 173.6,
@@ -13250,18 +13268,9 @@
           "status": "Drafted"
         },
         {
-          "name": "Malik Nabers",
-          "playerId": 4595348,
-          "points": 172.1,
-          "position": "WR",
-          "round": 4,
-          "roundPick": 6,
-          "status": "Drafted"
-        },
-        {
           "name": "Rome Odunze",
           "playerId": 4431299,
-          "points": 153.9,
+          "points": 164.2,
           "position": "WR",
           "round": 9,
           "roundPick": 5,
@@ -13270,34 +13279,34 @@
         {
           "name": "KC Concepcion",
           "playerId": 4870653,
-          "points": 128.8,
+          "points": 145.7,
           "position": "WR",
           "round": 16,
           "roundPick": 6,
           "status": "Drafted"
         },
         {
-          "name": "Keenan Allen",
-          "playerId": 15818,
-          "points": 125.2,
-          "position": "WR",
-          "round": null,
-          "roundPick": null,
-          "status": "Free Agent"
-        },
-        {
           "name": "DJ Moore",
           "playerId": 3915416,
-          "points": 113.0,
+          "points": 133.0,
           "position": "WR",
           "round": 8,
           "roundPick": 6,
           "status": "Drafted"
         },
         {
+          "name": "Keenan Allen",
+          "playerId": 15818,
+          "points": 131.1,
+          "position": "WR",
+          "round": null,
+          "roundPick": null,
+          "status": "Free Agent"
+        },
+        {
           "name": "T.J. Hockenson",
           "playerId": 4036133,
-          "points": 126.4,
+          "points": 136.2,
           "position": "TE",
           "round": 17,
           "roundPick": 5,
@@ -13306,7 +13315,7 @@
         {
           "name": "Tyler Warren",
           "playerId": 4431459,
-          "points": 102.0,
+          "points": 108.4,
           "position": "TE",
           "round": 7,
           "roundPick": 5,
@@ -13315,7 +13324,7 @@
         {
           "name": "Chase McLaughlin",
           "playerId": 3150744,
-          "points": 112.0,
+          "points": 115.0,
           "position": "K",
           "round": null,
           "roundPick": null,
@@ -13324,16 +13333,16 @@
         {
           "name": "Rams D/ST",
           "playerId": -16014,
-          "points": 97.0,
+          "points": 99.0,
           "position": "D/ST",
           "round": 11,
           "roundPick": 5,
           "status": "Drafted"
         },
         {
-          "name": "Jets D/ST",
-          "playerId": -16020,
-          "points": 87.0,
+          "name": "Raiders D/ST",
+          "playerId": -16013,
+          "points": 83.0,
           "position": "D/ST",
           "round": null,
           "roundPick": null,
@@ -13344,25 +13353,25 @@
         {
           "name": "Jared Goff",
           "playerId": 3046779,
-          "points": 219.3,
+          "points": 245.1,
           "position": "QB",
           "round": 5,
           "roundPick": 10,
           "status": "Drafted"
         },
         {
-          "name": "Baker Mayfield",
-          "playerId": 3052587,
-          "points": 104.2,
+          "name": "Shedeur Sanders",
+          "playerId": 4432762,
+          "points": 60.3,
           "position": "QB",
-          "round": 6,
-          "roundPick": 1,
-          "status": "Drafted"
+          "round": null,
+          "roundPick": null,
+          "status": "Free Agent"
         },
         {
           "name": "Bijan Robinson",
           "playerId": 4430807,
-          "points": 239.2,
+          "points": 253.6,
           "position": "RB",
           "round": 1,
           "roundPick": 10,
@@ -13371,10 +13380,28 @@
         {
           "name": "Bucky Irving",
           "playerId": 4596448,
-          "points": 228.6,
+          "points": 238.4,
           "position": "RB",
           "round": 7,
           "roundPick": 10,
+          "status": "Drafted"
+        },
+        {
+          "name": "Travis Etienne Jr.",
+          "playerId": 4239996,
+          "points": 85.1,
+          "position": "RB",
+          "round": 3,
+          "roundPick": 10,
+          "status": "Drafted"
+        },
+        {
+          "name": "Rachaad White",
+          "playerId": 4697815,
+          "points": 82.0,
+          "position": "RB",
+          "round": 16,
+          "roundPick": 1,
           "status": "Drafted"
         },
         {
@@ -13387,27 +13414,9 @@
           "status": "Drafted"
         },
         {
-          "name": "Rachaad White",
-          "playerId": 4697815,
-          "points": 78.5,
-          "position": "RB",
-          "round": 16,
-          "roundPick": 1,
-          "status": "Drafted"
-        },
-        {
-          "name": "Travis Etienne Jr.",
-          "playerId": 4239996,
-          "points": 70.2,
-          "position": "RB",
-          "round": 3,
-          "roundPick": 10,
-          "status": "Drafted"
-        },
-        {
           "name": "Chris Olave",
           "playerId": 4361370,
-          "points": 188.4,
+          "points": 216.0,
           "position": "WR",
           "round": 4,
           "roundPick": 1,
@@ -13416,7 +13425,7 @@
         {
           "name": "Justin Jefferson",
           "playerId": 4262921,
-          "points": 181.6,
+          "points": 196.9,
           "position": "WR",
           "round": 2,
           "roundPick": 1,
@@ -13434,7 +13443,7 @@
         {
           "name": "Courtland Sutton",
           "playerId": 3128429,
-          "points": 65.0,
+          "points": 70.5,
           "position": "WR",
           "round": 10,
           "roundPick": 1,
@@ -13443,7 +13452,7 @@
         {
           "name": "Harold Fannin Jr.",
           "playerId": 5083076,
-          "points": 140.4,
+          "points": 156.9,
           "position": "TE",
           "round": 8,
           "roundPick": 1,
@@ -13461,7 +13470,7 @@
         {
           "name": "Matt Gay",
           "playerId": 4249087,
-          "points": 115.0,
+          "points": 128.0,
           "position": "K",
           "round": null,
           "roundPick": null,
@@ -13470,27 +13479,27 @@
         {
           "name": "Cameron Dicker",
           "playerId": 4362081,
-          "points": 98.0,
+          "points": 103.0,
           "position": "K",
           "round": 11,
           "roundPick": 10,
           "status": "Drafted"
         },
         {
-          "name": "Texans D/ST",
-          "playerId": -16034,
-          "points": 86.0,
+          "name": "Browns D/ST",
+          "playerId": -16005,
+          "points": 105.0,
           "position": "D/ST",
-          "round": 9,
-          "roundPick": 10,
-          "status": "Drafted"
+          "round": null,
+          "roundPick": null,
+          "status": "Free Agent"
         },
         {
-          "name": "Eagles D/ST",
-          "playerId": -16021,
-          "points": 65.0,
+          "name": "Texans D/ST",
+          "playerId": -16034,
+          "points": 92.0,
           "position": "D/ST",
-          "round": 15,
+          "round": 9,
           "roundPick": 10,
           "status": "Drafted"
         }
@@ -13499,7 +13508,7 @@
         {
           "name": "Trevor Lawrence",
           "playerId": 4360310,
-          "points": 213.7,
+          "points": 220.9,
           "position": "QB",
           "round": 5,
           "roundPick": 8,
@@ -13526,11 +13535,20 @@
         {
           "name": "Joe Milton III",
           "playerId": 4360698,
-          "points": 60.0,
+          "points": 62.0,
           "position": "QB",
           "round": null,
           "roundPick": null,
           "status": "Free Agent"
+        },
+        {
+          "name": "James Cook III",
+          "playerId": 4379399,
+          "points": 247.8,
+          "position": "RB",
+          "round": 2,
+          "roundPick": 3,
+          "status": "Drafted"
         },
         {
           "name": "Javonte Williams",
@@ -13542,18 +13560,9 @@
           "status": "Drafted"
         },
         {
-          "name": "James Cook III",
-          "playerId": 4379399,
-          "points": 221.1,
-          "position": "RB",
-          "round": 2,
-          "roundPick": 3,
-          "status": "Drafted"
-        },
-        {
           "name": "Tony Pollard",
           "playerId": 3916148,
-          "points": 177.3,
+          "points": 202.1,
           "position": "RB",
           "round": 11,
           "roundPick": 8,
@@ -13562,7 +13571,7 @@
         {
           "name": "J.K. Dobbins",
           "playerId": 4241985,
-          "points": 62.5,
+          "points": 73.2,
           "position": "RB",
           "round": 9,
           "roundPick": 8,
@@ -13580,7 +13589,7 @@
         {
           "name": "Tetairoa McMillan",
           "playerId": 4685472,
-          "points": 186.2,
+          "points": 204.3,
           "position": "WR",
           "round": 6,
           "roundPick": 3,
@@ -13589,7 +13598,7 @@
         {
           "name": "Luther Burden III",
           "playerId": 4685278,
-          "points": 155.6,
+          "points": 169.7,
           "position": "WR",
           "round": 8,
           "roundPick": 3,
@@ -13598,7 +13607,7 @@
         {
           "name": "Romeo Doubs",
           "playerId": 4361432,
-          "points": 62.0,
+          "points": 71.4,
           "position": "WR",
           "round": 13,
           "roundPick": 8,
@@ -13607,7 +13616,7 @@
         {
           "name": "Jordan Addison",
           "playerId": 4429205,
-          "points": 60.0,
+          "points": 70.0,
           "position": "WR",
           "round": 15,
           "roundPick": 8,
@@ -13616,7 +13625,7 @@
         {
           "name": "Brian Thomas Jr.",
           "playerId": 4432773,
-          "points": 50.1,
+          "points": 52.1,
           "position": "WR",
           "round": 12,
           "roundPick": 3,
@@ -13625,7 +13634,7 @@
         {
           "name": "Sam LaPorta",
           "playerId": 4430027,
-          "points": 124.6,
+          "points": 130.4,
           "position": "TE",
           "round": 7,
           "roundPick": 8,
@@ -13643,7 +13652,7 @@
         {
           "name": "Jason Myers",
           "playerId": 2473037,
-          "points": 96.0,
+          "points": 104.0,
           "position": "K",
           "round": null,
           "roundPick": null,
@@ -13652,7 +13661,7 @@
         {
           "name": "Jaguars D/ST",
           "playerId": -16030,
-          "points": 89.0,
+          "points": 100.0,
           "position": "D/ST",
           "round": null,
           "roundPick": null,
@@ -13663,7 +13672,7 @@
         {
           "name": "Bryce Young",
           "playerId": 4685720,
-          "points": 211.0,
+          "points": 239.2,
           "position": "QB",
           "round": 11,
           "roundPick": 6,
@@ -13672,7 +13681,7 @@
         {
           "name": "Justin Herbert",
           "playerId": 4038941,
-          "points": 124.3,
+          "points": 156.9,
           "position": "QB",
           "round": null,
           "roundPick": null,
@@ -13681,7 +13690,7 @@
         {
           "name": "Sam Darnold",
           "playerId": 3912547,
-          "points": 113.6,
+          "points": 143.0,
           "position": "QB",
           "round": 17,
           "roundPick": 6,
@@ -13690,7 +13699,7 @@
         {
           "name": "Christian McCaffrey",
           "playerId": 3117251,
-          "points": 271.1,
+          "points": 284.7,
           "position": "RB",
           "round": 1,
           "roundPick": 6,
@@ -13708,7 +13717,7 @@
         {
           "name": "Rhamondre Stevenson",
           "playerId": 4569173,
-          "points": 172.8,
+          "points": 180.3,
           "position": "RB",
           "round": 8,
           "roundPick": 5,
@@ -13717,7 +13726,7 @@
         {
           "name": "Kyle Monangai",
           "playerId": 4608686,
-          "points": 84.8,
+          "points": 101.0,
           "position": "RB",
           "round": 12,
           "roundPick": 5,
@@ -13726,11 +13735,38 @@
         {
           "name": "Audric Estime",
           "playerId": 4569682,
-          "points": 37.4,
+          "points": 38.2,
           "position": "RB",
           "round": null,
           "roundPick": null,
           "status": "Free Agent"
+        },
+        {
+          "name": "Drake London",
+          "playerId": 4426502,
+          "points": 204.7,
+          "position": "WR",
+          "round": 3,
+          "roundPick": 6,
+          "status": "Drafted"
+        },
+        {
+          "name": "Zay Flowers",
+          "playerId": 4429615,
+          "points": 196.1,
+          "position": "WR",
+          "round": 5,
+          "roundPick": 6,
+          "status": "Drafted"
+        },
+        {
+          "name": "Tee Higgins",
+          "playerId": 4239993,
+          "points": 191.3,
+          "position": "WR",
+          "round": 7,
+          "roundPick": 6,
+          "status": "Drafted"
         },
         {
           "name": "George Pickens",
@@ -13742,45 +13778,9 @@
           "status": "Drafted"
         },
         {
-          "name": "Tee Higgins",
-          "playerId": 4239993,
-          "points": 183.7,
-          "position": "WR",
-          "round": 7,
-          "roundPick": 6,
-          "status": "Drafted"
-        },
-        {
-          "name": "Drake London",
-          "playerId": 4426502,
-          "points": 178.1,
-          "position": "WR",
-          "round": 3,
-          "roundPick": 6,
-          "status": "Drafted"
-        },
-        {
-          "name": "Zay Flowers",
-          "playerId": 4429615,
-          "points": 177.3,
-          "position": "WR",
-          "round": 5,
-          "roundPick": 6,
-          "status": "Drafted"
-        },
-        {
-          "name": "Tre Tucker",
-          "playerId": 4428718,
-          "points": 121.6,
-          "position": "WR",
-          "round": null,
-          "roundPick": null,
-          "status": "Free Agent"
-        },
-        {
           "name": "Hunter Henry",
           "playerId": 3046439,
-          "points": 104.4,
+          "points": 111.7,
           "position": "TE",
           "round": null,
           "roundPick": null,
@@ -13789,11 +13789,20 @@
         {
           "name": "Mark Andrews",
           "playerId": 3116365,
-          "points": 82.3,
+          "points": 84.2,
           "position": "TE",
           "round": 13,
           "roundPick": 6,
           "status": "Drafted"
+        },
+        {
+          "name": "Jason Sanders",
+          "playerId": 3124679,
+          "points": 140.0,
+          "position": "K",
+          "round": null,
+          "roundPick": null,
+          "status": "Free Agent"
         },
         {
           "name": "Brandon Aubrey",
@@ -13807,7 +13816,7 @@
         {
           "name": "Vikings D/ST",
           "playerId": -16016,
-          "points": 141.0,
+          "points": 154.0,
           "position": "D/ST",
           "round": null,
           "roundPick": null,
@@ -13827,34 +13836,25 @@
         {
           "name": "Patrick Mahomes",
           "playerId": 3139477,
-          "points": 222.7,
+          "points": 236.6,
           "position": "QB",
           "round": 4,
           "roundPick": 7,
           "status": "Drafted"
         },
         {
-          "name": "Tyler Shough",
-          "playerId": 4360689,
-          "points": 183.1,
+          "name": "Anthony Richardson Sr.",
+          "playerId": 4429084,
+          "points": 44.8,
           "position": "QB",
-          "round": 9,
-          "roundPick": 4,
-          "status": "Drafted"
-        },
-        {
-          "name": "Emmett Johnson",
-          "playerId": 4832955,
-          "points": 145.8,
-          "position": "RB",
           "round": null,
           "roundPick": null,
           "status": "Free Agent"
         },
         {
-          "name": "Braelon Allen",
-          "playerId": 4685247,
-          "points": 128.4,
+          "name": "Emmett Johnson",
+          "playerId": 4832955,
+          "points": 146.2,
           "position": "RB",
           "round": null,
           "roundPick": null,
@@ -13872,11 +13872,20 @@
         {
           "name": "Cam Skattebo",
           "playerId": 4696981,
-          "points": 110.7,
+          "points": 116.9,
           "position": "RB",
           "round": 7,
           "roundPick": 4,
           "status": "Drafted"
+        },
+        {
+          "name": "RJ Harvey",
+          "playerId": 4568490,
+          "points": 100.1,
+          "position": "RB",
+          "round": null,
+          "roundPick": null,
+          "status": "Free Agent"
         },
         {
           "name": "Chris Rodriguez Jr.",
@@ -13890,7 +13899,7 @@
         {
           "name": "Josh Jacobs",
           "playerId": 4047365,
-          "points": 54.5,
+          "points": 72.6,
           "position": "RB",
           "round": 10,
           "roundPick": 7,
@@ -13899,7 +13908,7 @@
         {
           "name": "Isiah Pacheco",
           "playerId": 4361529,
-          "points": 0.0,
+          "points": 8.7,
           "position": "RB",
           "round": 16,
           "roundPick": 7,
@@ -13908,7 +13917,7 @@
         {
           "name": "Jaxon Smith-Njigba",
           "playerId": 4430878,
-          "points": 295.2,
+          "points": 337.3,
           "position": "WR",
           "round": 5,
           "roundPick": 4,
@@ -13917,16 +13926,16 @@
         {
           "name": "Matthew Golden",
           "playerId": 4701936,
-          "points": 206.4,
+          "points": 231.8,
           "position": "WR",
           "round": 11,
           "roundPick": 4,
           "status": "Drafted"
         },
         {
-          "name": "Ryan Flournoy",
-          "playerId": 5083754,
-          "points": 112.3,
+          "name": "Ladd McConkey",
+          "playerId": 4612826,
+          "points": 113.3,
           "position": "WR",
           "round": null,
           "roundPick": null,
@@ -13944,7 +13953,7 @@
         {
           "name": "Mike Gesicki",
           "playerId": 3116164,
-          "points": 99.1,
+          "points": 105.0,
           "position": "TE",
           "round": null,
           "roundPick": null,
@@ -13962,7 +13971,7 @@
         {
           "name": "Cam Little",
           "playerId": 4686361,
-          "points": 128.0,
+          "points": 137.0,
           "position": "K",
           "round": 14,
           "roundPick": 7,
@@ -13971,7 +13980,7 @@
         {
           "name": "Buccaneers D/ST",
           "playerId": -16027,
-          "points": 114.0,
+          "points": 126.0,
           "position": "D/ST",
           "round": null,
           "roundPick": null,
