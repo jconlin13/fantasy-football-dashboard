@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15",
+  "generated": "2026-12-16",
   "leagueName": "MHD Fantasy League",
   "rosters": {
     "2018": {
@@ -12907,15 +12907,6 @@
           "name": "Omarion Hampton",
           "playerId": 4685382,
           "points": 133.7,
-          "position": "RB",
-          "round": null,
-          "roundPick": null,
-          "status": "Free Agent"
-        },
-        {
-          "name": "Sione Vaki",
-          "playerId": 4912274,
-          "points": 50.3,
           "position": "RB",
           "round": null,
           "roundPick": null,
