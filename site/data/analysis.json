@@ -21,12 +21,12 @@
         "year": 2021
       },
       {
-        "baseline": 167.24,
+        "baseline": 168.77,
         "manager": "Spencer C.",
         "overall": 18,
         "returned": 402.42,
         "round": 2,
-        "vsSlot": 235.18,
+        "vsSlot": 233.65,
         "year": 2022
       },
       {
@@ -39,21 +39,21 @@
         "year": 2024
       },
       {
-        "baseline": 121.58,
+        "baseline": 123.53,
         "manager": "Tyler S.",
         "overall": 44,
-        "returned": 337.26,
+        "returned": 354.76,
         "round": 5,
-        "vsSlot": 215.68,
+        "vsSlot": 231.23,
         "year": 2026
       },
       {
-        "baseline": 118.32,
+        "baseline": 118.96,
         "manager": "Griffin B.",
         "overall": 128,
         "returned": 325.64,
         "round": 13,
-        "vsSlot": 207.32,
+        "vsSlot": 206.68,
         "year": 2018
       },
       {
@@ -64,6 +64,15 @@
         "round": 12,
         "vsSlot": 206.22,
         "year": 2020
+      },
+      {
+        "baseline": 126.41,
+        "manager": "Olivia M.",
+        "overall": 96,
+        "returned": 329.5,
+        "round": 10,
+        "vsSlot": 203.09,
+        "year": 2026
       },
       {
         "baseline": 143.76,
@@ -82,99 +91,90 @@
         "round": 13,
         "vsSlot": 199.49,
         "year": 2019
-      },
-      {
-        "baseline": 78.62,
-        "manager": "Jack C.",
-        "overall": 125,
-        "returned": 277.98,
-        "round": 13,
-        "vsSlot": 199.36,
-        "year": 2018
       }
     ],
     "byManager": [
       {
-        "avgVsSlot": 21.02,
+        "avgVsSlot": 20.29,
         "avgWeeksHeld": 13.75,
         "manager": "Josh D.",
         "picks": 16,
-        "totalVsSlot": 336.3
+        "totalVsSlot": 324.6
       },
       {
-        "avgVsSlot": 11.94,
-        "avgWeeksHeld": 13.69,
+        "avgVsSlot": 12.17,
+        "avgWeeksHeld": 13.77,
         "manager": "Tommy G.",
         "picks": 150,
-        "totalVsSlot": 1791.1
+        "totalVsSlot": 1825.6
       },
       {
-        "avgVsSlot": 7.66,
-        "avgWeeksHeld": 14.54,
+        "avgVsSlot": 7.85,
+        "avgWeeksHeld": 14.63,
         "manager": "Teddy C.",
         "picks": 150,
-        "totalVsSlot": 1148.6
+        "totalVsSlot": 1177.6
       },
       {
-        "avgVsSlot": 6.55,
-        "avgWeeksHeld": 12.69,
+        "avgVsSlot": 6.76,
+        "avgWeeksHeld": 12.78,
         "manager": "Olivia M.",
         "picks": 134,
-        "totalVsSlot": 877.1
+        "totalVsSlot": 905.3
       },
       {
-        "avgVsSlot": 5.45,
-        "avgWeeksHeld": 12.77,
+        "avgVsSlot": 5.28,
+        "avgWeeksHeld": 12.87,
         "manager": "Spencer C.",
         "picks": 150,
-        "totalVsSlot": 818.2
+        "totalVsSlot": 792.4
       },
       {
-        "avgVsSlot": 0.67,
-        "avgWeeksHeld": 12.21,
+        "avgVsSlot": 0.44,
+        "avgWeeksHeld": 12.27,
         "manager": "Jack C.",
         "picks": 150,
-        "totalVsSlot": 101.2
+        "totalVsSlot": 65.3
       },
       {
-        "avgVsSlot": -1.42,
-        "avgWeeksHeld": 11.85,
+        "avgVsSlot": -1.2,
+        "avgWeeksHeld": 11.93,
         "manager": "Griffin B.",
         "picks": 150,
-        "totalVsSlot": -212.4
+        "totalVsSlot": -180.0
       },
       {
-        "avgVsSlot": -2.81,
-        "avgWeeksHeld": 13.08,
-        "manager": "Nathan M.",
-        "picks": 150,
-        "totalVsSlot": -420.9
-      },
-      {
-        "avgVsSlot": -2.95,
-        "avgWeeksHeld": 11.13,
+        "avgVsSlot": -2.84,
+        "avgWeeksHeld": 11.21,
         "manager": "Max O.",
         "picks": 150,
-        "totalVsSlot": -442.1
+        "totalVsSlot": -425.3
       },
       {
-        "avgVsSlot": -12.54,
-        "avgWeeksHeld": 11.33,
+        "avgVsSlot": -2.99,
+        "avgWeeksHeld": 13.15,
+        "manager": "Nathan M.",
+        "picks": 150,
+        "totalVsSlot": -448.5
+      },
+      {
+        "avgVsSlot": -12.56,
+        "avgWeeksHeld": 11.39,
         "manager": "Tyler S.",
         "picks": 150,
-        "totalVsSlot": -1880.8
+        "totalVsSlot": -1884.2
       },
       {
-        "avgVsSlot": -14.11,
-        "avgWeeksHeld": 11.01,
+        "avgVsSlot": -14.35,
+        "avgWeeksHeld": 11.09,
         "manager": "Liam H.",
         "picks": 150,
-        "totalVsSlot": -2116.1
+        "totalVsSlot": -2152.5
       }
     ],
     "bySlot": [
       {
-        "avgReturn": 179.4,
+        "avgReturn": 183.02,
         "overall": 1,
         "picks": 9
       },
@@ -184,7 +184,7 @@
         "picks": 9
       },
       {
-        "avgReturn": 285.5,
+        "avgReturn": 288.51,
         "overall": 3,
         "picks": 9
       },
@@ -199,47 +199,47 @@
         "picks": 9
       },
       {
-        "avgReturn": 265.43,
+        "avgReturn": 268.57,
         "overall": 6,
         "picks": 9
       },
       {
-        "avgReturn": 333.7,
+        "avgReturn": 337.05,
         "overall": 7,
         "picks": 9
       },
       {
-        "avgReturn": 292.19,
+        "avgReturn": 292.65,
         "overall": 8,
         "picks": 9
       },
       {
-        "avgReturn": 234.07,
+        "avgReturn": 234.78,
         "overall": 9,
         "picks": 9
       },
       {
-        "avgReturn": 190.51,
+        "avgReturn": 191.78,
         "overall": 10,
         "picks": 9
       },
       {
-        "avgReturn": 263.32,
+        "avgReturn": 265.48,
         "overall": 11,
         "picks": 9
       },
       {
-        "avgReturn": 245.46,
+        "avgReturn": 247.26,
         "overall": 12,
         "picks": 9
       },
       {
-        "avgReturn": 240.13,
+        "avgReturn": 241.41,
         "overall": 13,
         "picks": 9
       },
       {
-        "avgReturn": 220.36,
+        "avgReturn": 220.66,
         "overall": 14,
         "picks": 9
       },
@@ -254,27 +254,27 @@
         "picks": 9
       },
       {
-        "avgReturn": 216.47,
+        "avgReturn": 219.58,
         "overall": 17,
         "picks": 9
       },
       {
-        "avgReturn": 167.24,
+        "avgReturn": 168.77,
         "overall": 18,
         "picks": 9
       },
       {
-        "avgReturn": 227.04,
+        "avgReturn": 227.89,
         "overall": 19,
         "picks": 9
       },
       {
-        "avgReturn": 192.75,
+        "avgReturn": 195.08,
         "overall": 20,
         "picks": 9
       },
       {
-        "avgReturn": 227.89,
+        "avgReturn": 229.38,
         "overall": 21,
         "picks": 9
       },
@@ -284,7 +284,7 @@
         "picks": 9
       },
       {
-        "avgReturn": 256.04,
+        "avgReturn": 258.26,
         "overall": 23,
         "picks": 9
       },
@@ -294,7 +294,7 @@
         "picks": 9
       },
       {
-        "avgReturn": 176.41,
+        "avgReturn": 177.48,
         "overall": 25,
         "picks": 9
       },
@@ -304,32 +304,32 @@
         "picks": 9
       },
       {
-        "avgReturn": 202.74,
+        "avgReturn": 205.24,
         "overall": 27,
         "picks": 9
       },
       {
-        "avgReturn": 242.4,
+        "avgReturn": 243.49,
         "overall": 28,
         "picks": 9
       },
       {
-        "avgReturn": 212.04,
+        "avgReturn": 213.01,
         "overall": 29,
         "picks": 9
       },
       {
-        "avgReturn": 186.59,
+        "avgReturn": 188.19,
         "overall": 30,
         "picks": 9
       },
       {
-        "avgReturn": 217.62,
+        "avgReturn": 219.77,
         "overall": 31,
         "picks": 9
       },
       {
-        "avgReturn": 197.76,
+        "avgReturn": 198.99,
         "overall": 32,
         "picks": 9
       },
@@ -339,42 +339,42 @@
         "picks": 9
       },
       {
-        "avgReturn": 167.86,
+        "avgReturn": 169.53,
         "overall": 34,
         "picks": 9
       },
       {
-        "avgReturn": 202.21,
+        "avgReturn": 203.76,
         "overall": 35,
         "picks": 9
       },
       {
-        "avgReturn": 167.54,
+        "avgReturn": 169.92,
         "overall": 36,
         "picks": 9
       },
       {
-        "avgReturn": 231.19,
+        "avgReturn": 231.91,
         "overall": 37,
         "picks": 9
       },
       {
-        "avgReturn": 192.64,
+        "avgReturn": 196.25,
         "overall": 38,
         "picks": 9
       },
       {
-        "avgReturn": 171.74,
+        "avgReturn": 173.2,
         "overall": 39,
         "picks": 9
       },
       {
-        "avgReturn": 198.4,
+        "avgReturn": 199.05,
         "overall": 40,
         "picks": 9
       },
       {
-        "avgReturn": 192.18,
+        "avgReturn": 193.72,
         "overall": 41,
         "picks": 9
       },
@@ -384,12 +384,12 @@
         "picks": 9
       },
       {
-        "avgReturn": 216.4,
+        "avgReturn": 218.61,
         "overall": 43,
         "picks": 9
       },
       {
-        "avgReturn": 121.58,
+        "avgReturn": 123.53,
         "overall": 44,
         "picks": 9
       },
@@ -399,12 +399,12 @@
         "picks": 9
       },
       {
-        "avgReturn": 173.94,
+        "avgReturn": 175.1,
         "overall": 46,
         "picks": 9
       },
       {
-        "avgReturn": 171.36,
+        "avgReturn": 173.87,
         "overall": 47,
         "picks": 9
       },
@@ -414,12 +414,12 @@
         "picks": 9
       },
       {
-        "avgReturn": 159.38,
+        "avgReturn": 161.34,
         "overall": 49,
         "picks": 9
       },
       {
-        "avgReturn": 199.04,
+        "avgReturn": 199.77,
         "overall": 50,
         "picks": 9
       },
@@ -434,17 +434,17 @@
         "picks": 9
       },
       {
-        "avgReturn": 138.17,
+        "avgReturn": 141.96,
         "overall": 53,
         "picks": 9
       },
       {
-        "avgReturn": 154.48,
+        "avgReturn": 154.93,
         "overall": 54,
         "picks": 9
       },
       {
-        "avgReturn": 190.08,
+        "avgReturn": 191.92,
         "overall": 55,
         "picks": 9
       },
@@ -459,12 +459,12 @@
         "picks": 9
       },
       {
-        "avgReturn": 163.07,
+        "avgReturn": 165.82,
         "overall": 58,
         "picks": 9
       },
       {
-        "avgReturn": 216.54,
+        "avgReturn": 219.58,
         "overall": 59,
         "picks": 9
       },
@@ -479,7 +479,7 @@
         "picks": 9
       },
       {
-        "avgReturn": 182.56,
+        "avgReturn": 184.1,
         "overall": 62,
         "picks": 9
       },
@@ -489,32 +489,32 @@
         "picks": 9
       },
       {
-        "avgReturn": 178.0,
+        "avgReturn": 180.14,
         "overall": 64,
         "picks": 9
       },
       {
-        "avgReturn": 188.5,
+        "avgReturn": 189.88,
         "overall": 65,
         "picks": 9
       },
       {
-        "avgReturn": 205.28,
+        "avgReturn": 207.68,
         "overall": 66,
         "picks": 9
       },
       {
-        "avgReturn": 93.3,
+        "avgReturn": 94.84,
         "overall": 67,
         "picks": 9
       },
       {
-        "avgReturn": 112.84,
+        "avgReturn": 113.54,
         "overall": 68,
         "picks": 9
       },
       {
-        "avgReturn": 156.26,
+        "avgReturn": 158.23,
         "overall": 69,
         "picks": 9
       },
@@ -524,7 +524,7 @@
         "picks": 9
       },
       {
-        "avgReturn": 127.42,
+        "avgReturn": 129.47,
         "overall": 71,
         "picks": 9
       },
@@ -534,7 +534,7 @@
         "picks": 9
       },
       {
-        "avgReturn": 103.64,
+        "avgReturn": 106.0,
         "overall": 73,
         "picks": 9
       },
@@ -544,12 +544,12 @@
         "picks": 9
       },
       {
-        "avgReturn": 112.08,
+        "avgReturn": 113.9,
         "overall": 75,
         "picks": 9
       },
       {
-        "avgReturn": 142.57,
+        "avgReturn": 145.82,
         "overall": 76,
         "picks": 9
       },
@@ -559,7 +559,7 @@
         "picks": 9
       },
       {
-        "avgReturn": 129.12,
+        "avgReturn": 130.66,
         "overall": 78,
         "picks": 9
       },
@@ -579,12 +579,12 @@
         "picks": 9
       },
       {
-        "avgReturn": 176.17,
+        "avgReturn": 178.12,
         "overall": 82,
         "picks": 9
       },
       {
-        "avgReturn": 108.31,
+        "avgReturn": 109.23,
         "overall": 83,
         "picks": 9
       },
@@ -594,7 +594,7 @@
         "picks": 9
       },
       {
-        "avgReturn": 102.0,
+        "avgReturn": 103.69,
         "overall": 85,
         "picks": 9
       },
@@ -604,27 +604,27 @@
         "picks": 9
       },
       {
-        "avgReturn": 111.56,
+        "avgReturn": 112.13,
         "overall": 87,
         "picks": 9
       },
       {
-        "avgReturn": 88.42,
+        "avgReturn": 89.15,
         "overall": 88,
         "picks": 9
       },
       {
-        "avgReturn": 123.13,
+        "avgReturn": 123.67,
         "overall": 89,
         "picks": 9
       },
       {
-        "avgReturn": 171.57,
+        "avgReturn": 172.35,
         "overall": 90,
         "picks": 9
       },
       {
-        "avgReturn": 125.74,
+        "avgReturn": 126.14,
         "overall": 91,
         "picks": 9
       },
@@ -644,17 +644,17 @@
         "picks": 9
       },
       {
-        "avgReturn": 137.95,
+        "avgReturn": 138.62,
         "overall": 95,
         "picks": 9
       },
       {
-        "avgReturn": 123.52,
+        "avgReturn": 126.41,
         "overall": 96,
         "picks": 9
       },
       {
-        "avgReturn": 98.41,
+        "avgReturn": 100.36,
         "overall": 97,
         "picks": 9
       },
@@ -664,7 +664,7 @@
         "picks": 9
       },
       {
-        "avgReturn": 110.79,
+        "avgReturn": 111.57,
         "overall": 99,
         "picks": 9
       },
@@ -674,7 +674,7 @@
         "picks": 9
       },
       {
-        "avgReturn": 100.73,
+        "avgReturn": 101.72,
         "overall": 101,
         "picks": 9
       },
@@ -689,17 +689,17 @@
         "picks": 9
       },
       {
-        "avgReturn": 89.42,
+        "avgReturn": 90.36,
         "overall": 104,
         "picks": 9
       },
       {
-        "avgReturn": 115.04,
+        "avgReturn": 116.04,
         "overall": 105,
         "picks": 9
       },
       {
-        "avgReturn": 99.83,
+        "avgReturn": 103.22,
         "overall": 106,
         "picks": 9
       },
@@ -709,12 +709,12 @@
         "picks": 9
       },
       {
-        "avgReturn": 87.24,
+        "avgReturn": 89.22,
         "overall": 108,
         "picks": 9
       },
       {
-        "avgReturn": 125.89,
+        "avgReturn": 127.62,
         "overall": 109,
         "picks": 9
       },
@@ -739,12 +739,12 @@
         "picks": 9
       },
       {
-        "avgReturn": 109.89,
+        "avgReturn": 110.33,
         "overall": 114,
         "picks": 9
       },
       {
-        "avgReturn": 102.05,
+        "avgReturn": 103.48,
         "overall": 115,
         "picks": 9
       },
@@ -759,22 +759,22 @@
         "picks": 9
       },
       {
-        "avgReturn": 136.73,
+        "avgReturn": 138.14,
         "overall": 118,
         "picks": 9
       },
       {
-        "avgReturn": 87.72,
+        "avgReturn": 88.31,
         "overall": 119,
         "picks": 9
       },
       {
-        "avgReturn": 101.97,
+        "avgReturn": 103.34,
         "overall": 120,
         "picks": 9
       },
       {
-        "avgReturn": 56.58,
+        "avgReturn": 57.82,
         "overall": 121,
         "picks": 9
       },
@@ -794,22 +794,22 @@
         "picks": 9
       },
       {
-        "avgReturn": 78.62,
+        "avgReturn": 79.48,
         "overall": 125,
         "picks": 9
       },
       {
-        "avgReturn": 110.01,
+        "avgReturn": 110.6,
         "overall": 126,
         "picks": 9
       },
       {
-        "avgReturn": 81.59,
+        "avgReturn": 82.26,
         "overall": 127,
         "picks": 9
       },
       {
-        "avgReturn": 118.32,
+        "avgReturn": 118.96,
         "overall": 128,
         "picks": 9
       },
@@ -839,7 +839,7 @@
         "picks": 9
       },
       {
-        "avgReturn": 70.95,
+        "avgReturn": 72.32,
         "overall": 134,
         "picks": 9
       },
@@ -849,22 +849,22 @@
         "picks": 9
       },
       {
-        "avgReturn": 114.99,
+        "avgReturn": 118.1,
         "overall": 136,
         "picks": 9
       },
       {
-        "avgReturn": 100.36,
+        "avgReturn": 101.69,
         "overall": 137,
         "picks": 9
       },
       {
-        "avgReturn": 125.39,
+        "avgReturn": 126.5,
         "overall": 138,
         "picks": 9
       },
       {
-        "avgReturn": 69.83,
+        "avgReturn": 71.06,
         "overall": 139,
         "picks": 9
       },
@@ -884,7 +884,7 @@
         "picks": 9
       },
       {
-        "avgReturn": 81.94,
+        "avgReturn": 82.09,
         "overall": 143,
         "picks": 9
       },
@@ -904,17 +904,17 @@
         "picks": 9
       },
       {
-        "avgReturn": 49.97,
+        "avgReturn": 51.0,
         "overall": 147,
         "picks": 9
       },
       {
-        "avgReturn": 49.13,
+        "avgReturn": 51.76,
         "overall": 148,
         "picks": 9
       },
       {
-        "avgReturn": 113.03,
+        "avgReturn": 113.56,
         "overall": 149,
         "picks": 9
       },
@@ -924,7 +924,7 @@
         "picks": 9
       },
       {
-        "avgReturn": 61.91,
+        "avgReturn": 62.51,
         "overall": 151,
         "picks": 9
       },
@@ -949,7 +949,7 @@
         "picks": 9
       },
       {
-        "avgReturn": 59.36,
+        "avgReturn": 59.98,
         "overall": 156,
         "picks": 9
       },
@@ -974,7 +974,7 @@
         "picks": 9
       },
       {
-        "avgReturn": 38.24,
+        "avgReturn": 38.64,
         "overall": 161,
         "picks": 5
       },
@@ -994,12 +994,12 @@
         "picks": 5
       },
       {
-        "avgReturn": 42.02,
+        "avgReturn": 45.06,
         "overall": 165,
         "picks": 5
       },
       {
-        "avgReturn": 99.3,
+        "avgReturn": 102.65,
         "overall": 166,
         "picks": 5
       },
@@ -1009,7 +1009,7 @@
         "picks": 5
       },
       {
-        "avgReturn": 24.78,
+        "avgReturn": 28.08,
         "overall": 168,
         "picks": 5
       },
@@ -1076,30 +1076,30 @@
     ],
     "worstPicks": [
       {
-        "baseline": 285.5,
+        "baseline": 288.51,
         "manager": "Griffin B.",
         "overall": 3,
         "returned": 15.4,
         "round": 1,
-        "vsSlot": -270.1,
+        "vsSlot": -273.11,
         "year": 2020
       },
       {
-        "baseline": 217.62,
+        "baseline": 219.77,
         "manager": "Josh D.",
         "overall": 31,
         "returned": 0,
         "round": 4,
-        "vsSlot": -217.62,
+        "vsSlot": -219.77,
         "year": 2018
       },
       {
-        "baseline": 216.47,
+        "baseline": 219.58,
         "manager": "Tyler S.",
         "overall": 17,
         "returned": 0.0,
         "round": 2,
-        "vsSlot": -216.47,
+        "vsSlot": -219.58,
         "year": 2023
       },
       {
@@ -1121,40 +1121,40 @@
         "year": 2026
       },
       {
-        "baseline": 212.04,
+        "baseline": 213.01,
         "manager": "Teddy C.",
         "overall": 29,
         "returned": 23.1,
         "round": 3,
-        "vsSlot": -188.94,
+        "vsSlot": -189.91,
         "year": 2023
       },
       {
-        "baseline": 265.43,
+        "baseline": 268.57,
         "manager": "Olivia M.",
         "overall": 6,
         "returned": 83.9,
         "round": 1,
-        "vsSlot": -181.53,
+        "vsSlot": -184.67,
         "year": 2020
       },
       {
-        "baseline": 198.4,
-        "manager": "Tyler S.",
-        "overall": 40,
-        "returned": 17.0,
-        "round": 4,
-        "vsSlot": -181.4,
-        "year": 2021
-      },
-      {
-        "baseline": 179.4,
+        "baseline": 183.02,
         "manager": "Spencer C.",
         "overall": 1,
         "returned": 0.0,
         "round": 1,
-        "vsSlot": -179.4,
+        "vsSlot": -183.02,
         "year": 2018
+      },
+      {
+        "baseline": 199.05,
+        "manager": "Tyler S.",
+        "overall": 40,
+        "returned": 17.0,
+        "round": 4,
+        "vsSlot": -182.05,
+        "year": 2021
       },
       {
         "baseline": 195.07,
@@ -1168,7 +1168,7 @@
     ]
   },
   "firstSeason": 2018,
-  "generated": "2026-12-16",
+  "generated": "2026-12-22",
   "headToHead": [
     {
       "avgMargin": 3.07,
@@ -1341,14 +1341,14 @@
       "wins": 3
     },
     {
-      "avgMargin": -11.27,
+      "avgMargin": -9.73,
       "losses": 9,
       "manager": "Jack C.",
-      "meetings": 18,
+      "meetings": 19,
       "opponent": "Teddy C.",
       "playoffLosses": 0,
-      "playoffWins": 0,
-      "wins": 9
+      "playoffWins": 1,
+      "wins": 10
     },
     {
       "avgMargin": -6.57,
@@ -1811,14 +1811,14 @@
       "wins": 14
     },
     {
-      "avgMargin": -3.99,
+      "avgMargin": -2.8,
       "losses": 10,
       "manager": "Olivia M.",
-      "meetings": 16,
+      "meetings": 17,
       "opponent": "Spencer C.",
       "playoffLosses": 0,
-      "playoffWins": 0,
-      "wins": 6
+      "playoffWins": 1,
+      "wins": 7
     },
     {
       "avgMargin": 4.55,
@@ -1911,12 +1911,12 @@
       "wins": 9
     },
     {
-      "avgMargin": 3.99,
-      "losses": 6,
+      "avgMargin": 2.8,
+      "losses": 7,
       "manager": "Spencer C.",
-      "meetings": 16,
+      "meetings": 17,
       "opponent": "Olivia M.",
-      "playoffLosses": 0,
+      "playoffLosses": 1,
       "playoffWins": 0,
       "wins": 10
     },
@@ -1961,12 +1961,12 @@
       "wins": 2
     },
     {
-      "avgMargin": 11.27,
-      "losses": 9,
+      "avgMargin": 9.73,
+      "losses": 10,
       "manager": "Teddy C.",
-      "meetings": 18,
+      "meetings": 19,
       "opponent": "Jack C.",
-      "playoffLosses": 0,
+      "playoffLosses": 1,
       "playoffWins": 0,
       "wins": 9
     },
@@ -2256,12 +2256,12 @@
   "lineups": {
     "career": [
       {
-        "actual": 16106.1,
-        "efficiency": 0.888,
-        "leftOnBench": 2030.6,
+        "actual": 16258.0,
+        "efficiency": 0.8875,
+        "leftOnBench": 2061.2,
         "manager": "Olivia M.",
-        "optimal": 18136.8,
-        "weeks": 118
+        "optimal": 18319.2,
+        "weeks": 119
       },
       {
         "actual": 19290.1,
@@ -2304,20 +2304,20 @@
         "weeks": 135
       },
       {
-        "actual": 16622.1,
-        "efficiency": 0.8697,
-        "leftOnBench": 2490.2,
+        "actual": 16757.6,
+        "efficiency": 0.8706,
+        "leftOnBench": 2491.2,
         "manager": "Spencer C.",
-        "optimal": 19112.3,
-        "weeks": 128
+        "optimal": 19248.8,
+        "weeks": 129
       },
       {
-        "actual": 16431.2,
-        "efficiency": 0.8674,
-        "leftOnBench": 2510.9,
+        "actual": 16598.5,
+        "efficiency": 0.8681,
+        "leftOnBench": 2522.9,
         "manager": "Jack C.",
-        "optimal": 18942.1,
-        "weeks": 130
+        "optimal": 19121.4,
+        "weeks": 131
       },
       {
         "actual": 15709.0,
@@ -2328,12 +2328,12 @@
         "weeks": 129
       },
       {
-        "actual": 16734.4,
-        "efficiency": 0.8651,
-        "leftOnBench": 2609.3,
+        "actual": 16883.6,
+        "efficiency": 0.8643,
+        "leftOnBench": 2650.4,
         "manager": "Teddy C.",
-        "optimal": 19343.7,
-        "weeks": 133
+        "optimal": 19534.0,
+        "weeks": 134
       },
       {
         "actual": 1896.5,
@@ -2955,10 +2955,10 @@
         "year": 2026
       },
       {
-        "efficiency": 0.903,
-        "leftOnBench": 195.5,
+        "efficiency": 0.9055,
+        "leftOnBench": 207.5,
         "manager": "Jack C.",
-        "weeks": 14,
+        "weeks": 15,
         "year": 2026
       },
       {
@@ -2983,24 +2983,24 @@
         "year": 2026
       },
       {
-        "efficiency": 0.8999,
-        "leftOnBench": 208.0,
+        "efficiency": 0.8945,
+        "leftOnBench": 238.6,
         "manager": "Olivia M.",
-        "weeks": 14,
+        "weeks": 15,
         "year": 2026
       },
       {
-        "efficiency": 0.8639,
-        "leftOnBench": 275.7,
+        "efficiency": 0.872,
+        "leftOnBench": 276.7,
         "manager": "Spencer C.",
-        "weeks": 14,
+        "weeks": 15,
         "year": 2026
       },
       {
-        "efficiency": 0.9303,
-        "leftOnBench": 151.0,
+        "efficiency": 0.9185,
+        "leftOnBench": 192.1,
         "manager": "Teddy C.",
-        "weeks": 14,
+        "weeks": 15,
         "year": 2026
       },
       {
@@ -3848,23 +3848,23 @@
       "lastSeason": 2026,
       "losses": 50,
       "manager": "Olivia M.",
-      "pointsAgainst": 15042.7,
-      "pointsFor": 16106.1,
+      "pointsAgainst": 15178.2,
+      "pointsFor": 16258.0,
       "seasons": 8,
-      "winPct": 0.576,
-      "wins": 68
+      "winPct": 0.58,
+      "wins": 69
     },
     {
       "active": true,
       "championships": 1,
       "firstSeason": 2018,
       "lastSeason": 2026,
-      "losses": 66,
+      "losses": 67,
       "manager": "Spencer C.",
-      "pointsAgainst": 16650.8,
-      "pointsFor": 16622.1,
+      "pointsAgainst": 16802.7,
+      "pointsFor": 16757.6,
       "seasons": 9,
-      "winPct": 0.484,
+      "winPct": 0.481,
       "wins": 62
     },
     {
@@ -3872,12 +3872,12 @@
       "championships": 1,
       "firstSeason": 2018,
       "lastSeason": 2026,
-      "losses": 72,
+      "losses": 73,
       "manager": "Teddy C.",
-      "pointsAgainst": 16915.8,
-      "pointsFor": 16734.4,
+      "pointsAgainst": 17083.1,
+      "pointsFor": 16883.6,
       "seasons": 9,
-      "winPct": 0.459,
+      "winPct": 0.455,
       "wins": 61
     },
     {
@@ -3952,11 +3952,11 @@
       "lastSeason": 2026,
       "losses": 75,
       "manager": "Jack C.",
-      "pointsAgainst": 17092.9,
-      "pointsFor": 16431.2,
+      "pointsAgainst": 17242.1,
+      "pointsFor": 16598.5,
       "seasons": 9,
-      "winPct": 0.423,
-      "wins": 55
+      "winPct": 0.427,
+      "wins": 56
     }
   ],
   "records": {
